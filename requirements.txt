@@ -1,0 +1,8 @@
+streamlit
+pandas
+plotly
+google-generativeai
+python-dotenv
+fpdf
+openpyxl
+numpy
